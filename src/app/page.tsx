@@ -1,4 +1,3 @@
-import Head from "next/head";
 import dynamic from "next/dynamic";
 import Projects from "@/components/Projects";
 import About from "@/components/About";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useScroll, useMotionValueEvent, motion } from "framer-motion";
+import { useScroll, useMotionValueEvent } from "framer-motion";
 
 const FRAME_COUNT = 127; // 128 images total (0 to 127)
 
